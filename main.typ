@@ -8,7 +8,8 @@
 #show: project.with(
   höst: true,
   år: 2026,
-  radavstånd: 6mm,
-  kolumnavstånd: 10mm,
+  // Avstånden är bild till bild
+  radavstånd: 70mm,
+  kolumnavstånd: 57mm,
   data: csv("dfunk.csv", row-type: dictionary),
 )

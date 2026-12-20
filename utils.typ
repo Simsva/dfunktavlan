@@ -1,5 +1,6 @@
 #let cerise = rgb("#e83d84")
 #let cerises = rgb("#ee2a7b")
+#let offcerise = rgb("#e2007f")
 #let offblack = rgb("#111")
 
 #let debug = state("debug", false)
@@ -16,19 +17,18 @@
     weight: 500,
   )
   
-  let wid = 4cm
-  let overhang = 1cm
-  //circle(stroke: 2pt + cerise, width: wid, height: wid, inset: 0pt, image(bild, width: wid, height: wid))
+  let wid = 40mm
+  let overhang = 10mm
   box(
     width: wid + overhang,
     stroke: if debug.get() {green + 2pt},
     fill: if debug.get() {green.transparentize(80%)},
     {
-      box(width: wid, height: wid, clip: true, radius: 50%, stroke: 2pt + cerise, image(bild, width: wid, height: wid))
-      v(-.5em)
-      text(cerise, 14pt, upper(post))
+      box(width: wid, height: wid, clip: true, radius: 50%, stroke: 2pt + offcerise, image(bild, width: wid, height: wid))
       v(-.3em)
-      text(14pt, namn)
+      text(offcerise, 12pt, upper(post))
+      v(-.3em)
+      text(12pt, weight: 400, namn)
     })
 }
 

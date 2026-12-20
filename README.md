@@ -19,6 +19,10 @@ Har man inte make kan man manuellt köra Typst med kommandot `typst compile
 --font-path=./fonts main.typ dFunktavla.pdf`. Eller byta ut `compile` mot
 `watch`.
 
+För att ändra år och termin (och andra inställningar som avstånd mellan poster)
+kan man ämndra i `main.typ`. Det borde vara ganska självförklarligt hur den
+fungerar.
+
 ## Spex
 
 Vill man lägga till roliga saker runtom tavlan är det lättast att göra via
@@ -43,7 +47,8 @@ man använda följande teckenkombinationer för att "formattera" texten:
 Typst kommer inte automatiskt att bryta ord över flera rader, så för långa
 funktionärsnamn, t.ex. Kårfullmäktigesuppleant, är det viktigt att manuellt
 lägga till bindestreck. Nya rader kan främst vara användbara för att texten ska
-bli lite finare.
+bli lite finare. Ett tips är att sätta igång debugläge (i `main.typ`) och kolla
+vilka poster som går utanför gränsen.
 
 Det finns ett exempel på hur `dfunk.csv` kan se ut i `dfunk-example.csv`. Man
 kan med fördel kopiera den till `dfunk.csv` för att testa. Det enklaste i
