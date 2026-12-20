@@ -1,0 +1,4 @@
+*.pdf
+*.csv
+/img/
+!/img/.gitkeep
