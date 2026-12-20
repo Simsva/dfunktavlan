@@ -1,4 +1,7 @@
 *.pdf
 *.csv
-/img/
+!/dfunk-example.csv
+
+/img/*
 !/img/.gitkeep
+!/img/missing.svg

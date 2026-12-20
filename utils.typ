@@ -5,7 +5,9 @@
 #let debug = state("debug", false)
 
 #let textproc(t) = {
-  t.replace("--", "-\n")
+  let t = t.replace("--", "-\n")
+  let t = t.replace("\\n", "\n")
+  return t
 }
 
 #let dfunk(post, namn, bild: "img/missing.svg") = context {
